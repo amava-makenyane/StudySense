@@ -5,12 +5,11 @@
 const POLICY_VERSION = '2026-10-28';
 
 const COMPANY = {
-  name: '[Your company name (Pty) Ltd]',
-  regNo: '[Company registration number]',
-  address: '[Physical address, South Africa]',
-  officer: '[Information Officer full name]',
-  officerEmail: '[privacy@yourdomain.co.za]',
-  officerPhone: '[Phone number]',
+  name: '[The NextWeb Studio (Pty) Ltd]',
+  address: '[Durban,Kwa-Zulu Natal South Africa]',
+  officer: '[Amava Makenyane]',
+  officerEmail: '[amahle.amava@gmail.com]',
+  officerPhone: '[079 554 5947]',
   aiProvider: '[AI provider name and the country its servers are in]',
   hosting: '[Hosting provider and region]',
   retentionDays: 30,     // days we keep account data after someone deletes their account
